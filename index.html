@@ -8,8 +8,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="apple-touch-icon" href="./icon-192.png">
   <title>Comics Xplorer</title>
-  <script type="module" crossorigin src="./assets/index-Cnv6B-vr.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CZwZq_DM.css">
+  <script type="module" crossorigin src="./assets/index-BVl3jlgf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DBeCeSWx.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body>
   <div id="app">
@@ -53,6 +53,17 @@
       </div>
     </main>
   </div>
+  <dialog id="sync-choice" aria-labelledby="sync-choice-title">
+    <form method="dialog" class="sync-choice-content">
+      <h2 id="sync-choice-title">Reading progress on another device</h2>
+      <p id="sync-choice-details"></p>
+      <div class="sync-choice-actions">
+        <button class="tool-button" value="furthest">Go to furthest page</button>
+        <button class="tool-button" value="last">Go to last-read page</button>
+        <button class="tool-button" value="stay">Stay on this device</button>
+      </div>
+    </form>
+  </dialog>
   <dialog id="reader" aria-label="Comic reader">
     <div class="reader-shell">
       <header class="reader-header"><button id="close-reader" class="tool-button">← Library</button><div class="reader-title" id="reader-title"></div><button id="bookmark-page" class="tool-button">＋ Bookmark</button></header>
