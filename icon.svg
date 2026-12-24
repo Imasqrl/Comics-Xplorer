@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="chrome" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#82969c"/><stop offset="1" stop-color="#e4efed"/></linearGradient></defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#192329" stroke="#71878c" stroke-width="12"/>
+  <rect x="72" y="72" width="368" height="368" rx="76" fill="url(#chrome)"/>
+  <path d="M151 147h68l37 59 37-59h68l-70 105 74 113h-69l-40-64-40 64h-69l74-113z" fill="#18272b"/>
+</svg>

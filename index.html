@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12171d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <title>Comics Xplorer</title>
+  <script type="module" crossorigin src="./assets/index-DKaeE7zP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-hfBGQ7hz.css">
+<link rel="manifest" href="./manifest.webmanifest"></head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">X</div><div class="brand-name">COMICS<span>XPLORER</span></div></div>
+      <nav aria-label="Library navigation">
+        <div class="nav-label">Discover</div>
+        <button class="nav-item active" data-filter="all"><span class="nav-icon">▦</span> My library</button>
+        <button class="nav-item" data-filter="reading"><span class="nav-icon">◷</span> Continue reading</button>
+        <button class="nav-item" data-filter="bookmarked"><span class="nav-icon">⌑</span> Bookmarks</button>
+        <div class="nav-label">Organize</div>
+        <button class="nav-item" data-filter="tagged"><span class="nav-icon">◇</span> Tagged</button>
+        <button class="nav-item" data-filter="all"><span class="nav-icon">↓</span> Downloads</button>
+      </nav>
+      <div class="side-bottom"><strong>Your comics, your space.</strong><p>Saved on this device for offline reading.</p><button class="text-button" id="export-data">Export bookmarks &amp; tags</button><button class="text-button" id="restore-data">Restore backup</button></div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div class="breadcrumbs">Comics Xplorer &nbsp; / &nbsp; <strong>My library</strong></div>
+        <button class="add-button" id="add-comics">＋ &nbsp; Add comics</button>
+        <input id="file-input" type="file" accept=".cbz,.pdf,application/pdf,application/zip" multiple hidden>
+        <input id="backup-input" type="file" accept=".json,application/json" hidden>
+      </header>
+      <div class="content">
+        <div class="heading"><div><div class="eyebrow">Your personal collection</div><h1>My library</h1><div class="subheading">Every story has a place.</div></div><div class="storage" id="storage-info"></div></div>
+        <div class="mobile-actions"><button class="text-button" id="mobile-export">Export bookmarks &amp; tags</button><button class="text-button" id="mobile-restore">Restore backup</button></div>
+        <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+        <section id="continue-reading" aria-label="Continue reading" hidden></section>
+        <section aria-labelledby="collection-title">
+          <div class="section-heading">
+            <div><h2 id="collection-title">Your collection</h2><p id="collection-count"></p></div>
+            <div class="controls"><label class="sr-only" for="search">Search titles and tags</label><input id="search" class="search" type="search" placeholder="Search titles or tags"><label class="sr-only" for="sort">Sort collection</label><select id="sort"><option value="added">Newest first</option><option value="name">Filename</option><option value="format">Format</option><option value="size">File size</option></select><div class="view-toggle" aria-label="Collection view"><button id="grid-view" class="selected" aria-label="Large cover view" aria-pressed="true">▦</button><button id="compact-view" aria-label="Compact view" aria-pressed="false">☰</button></div></div>
+          </div>
+          <div class="mobile-filters"><label for="filter">Show</label><select id="filter"><option value="all">All comics</option><option value="reading">Continue reading</option><option value="bookmarked">Bookmarked</option><option value="tagged">Tagged</option></select></div>
+          <div id="collection" class="grid"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <dialog id="reader" aria-label="Comic reader">
+    <div class="reader-shell">
+      <header class="reader-header"><button id="close-reader" class="tool-button">← Library</button><div class="reader-title" id="reader-title"></div><button id="bookmark-page" class="tool-button">＋ Bookmark</button></header>
+      <div class="reader-toolbar">
+        <button id="previous-page" class="tool-button" aria-label="Previous page">‹</button>
+        <label class="page-label">Page <input id="page-number" type="number" min="1" inputmode="numeric"> <span id="page-total"></span></label>
+        <button id="next-page" class="tool-button" aria-label="Next page">›</button>
+        <span class="divider"></span>
+        <button id="single-page" class="tool-button selected" aria-pressed="true">Single</button><button id="spread-page" class="tool-button" aria-pressed="false">Two pages</button>
+        <span class="divider"></span>
+        <button id="zoom-out" class="tool-button" aria-label="Zoom out">−</button><button id="zoom-reset" class="tool-button">Fit</button><button id="zoom-in" class="tool-button" aria-label="Zoom in">＋</button>
+        <button id="show-bookmarks" class="tool-button">Bookmarks</button>
+      </div>
+      <div id="bookmark-list" class="bookmark-list" hidden></div>
+      <div id="reader-status" class="reader-status" role="status" aria-live="polite"></div>
+      <div id="page-viewport" class="page-viewport" tabindex="0" aria-label="Comic pages. Drag to pan when zoomed."><div id="pages" class="pages"></div></div>
+    </div>
+  </dialog>
+</body>
+</html>
