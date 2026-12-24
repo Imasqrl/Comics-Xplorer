@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="apple-touch-icon" href="./icon-192.png">
   <title>Comics Xplorer</title>
-  <script type="module" crossorigin src="./assets/index-B-XXK1Lq.js"></script>
+  <script type="module" crossorigin src="./assets/index-U-PyEH49.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-DBeCeSWx.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body>
@@ -42,6 +42,14 @@
         <div class="mobile-actions"><button class="text-button" id="mobile-export">Export bookmarks &amp; tags</button><button class="text-button" id="mobile-restore">Restore backup</button></div>
         <p id="status" class="status" role="status" aria-live="polite" hidden></p>
         <section id="continue-reading" aria-label="Continue reading" hidden></section>
+        <section aria-labelledby="cloud-title">
+          <div class="section-heading">
+            <div><h2 id="cloud-title">OneDrive catalog</h2><p>Selected comics and possible copies in the app folder.</p></div>
+            <button class="tool-button" id="cloud-refresh">Refresh catalog</button>
+          </div>
+          <p id="cloud-status" class="book-meta" role="status" aria-live="polite">Connect OneDrive to view selected comics.</p>
+          <div id="cloud-collection" class="grid"></div>
+        </section>
         <section aria-labelledby="collection-title">
           <div class="section-heading">
             <div><h2 id="collection-title">Your collection</h2><p id="collection-count"></p></div>
