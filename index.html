@@ -9,8 +9,8 @@
   <link rel="icon" type="image/svg+xml" href="./comics-xplorer-icon-v2.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="./comics-xplorer-apple-180-v2.png">
   <title>Comics Xplorer</title>
-  <script type="module" crossorigin src="./assets/index-XCTckl8z.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C06sT6mn.css">
+  <script type="module" crossorigin src="./assets/index-B_c0v7ws.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BRr2neTj.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body>
   <div id="app">
@@ -28,6 +28,7 @@
         <button class="nav-item" data-filter="bookmarked"><span class="nav-icon">⌑</span> Bookmarks</button>
         <div class="nav-label">Organize</div>
         <button class="nav-item" data-filter="tagged"><span class="nav-icon">◇</span> Tagged</button>
+        <div id="tag-list" aria-label="Filter by tag"></div>
         <button class="nav-item" data-filter="all"><span class="nav-icon">↓</span> Downloads</button>
       </nav>
       <div class="side-bottom"><strong>Your comics, your space.</strong><p>Saved on this device for offline reading.</p><button class="text-button" id="export-data">Export bookmarks &amp; tags</button><button class="text-button" id="restore-data">Restore backup</button></div>
@@ -56,7 +57,7 @@
             <div><h2 id="collection-title">Your collection</h2><p id="collection-count"></p></div>
             <div class="controls"><label class="sr-only" for="search">Search titles and tags</label><input id="search" class="search" type="search" placeholder="Search titles or tags"><label class="sr-only" for="sort">Sort collection</label><select id="sort"><option value="added">Newest first</option><option value="name">Filename</option><option value="format">Format</option><option value="size">File size</option></select><div class="view-toggle" aria-label="Collection view"><button id="grid-view" class="selected" aria-label="Large cover view" aria-pressed="true">▦</button><button id="compact-view" aria-label="Compact view" aria-pressed="false">☰</button></div></div>
           </div>
-          <div class="mobile-filters"><label for="filter">Show</label><select id="filter"><option value="all">All comics</option><option value="reading">Continue reading</option><option value="bookmarked">Bookmarked</option><option value="tagged">Tagged</option></select></div>
+          <div class="mobile-filters"><label for="filter">Show</label><select id="filter"><option value="all">All comics</option><option value="reading">Continue reading</option><option value="bookmarked">Bookmarked</option><option value="tagged">Tagged</option><optgroup id="tag-options" label="Tags" hidden></optgroup></select></div>
           <div id="collection" class="grid"></div>
         </section>
       </div>
